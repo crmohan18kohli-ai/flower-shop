@@ -1,0 +1,6 @@
+{
+  "name": "AGRJ Flowers",
+  "description": "Fresh roses and flowers from Srirangam, Trichy. Choose your flowers by the kilo, send your order on WhatsApp, and we deliver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
